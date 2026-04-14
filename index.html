@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <title>Text Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <textarea id="editor" spellcheck="false" placeholder="Start typing..."></textarea>
+    <div id="status-bar">
+      <span id="status-path">New File</span>
+      <span id="status-length">Lines: 1 | Characters: 0</span>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
